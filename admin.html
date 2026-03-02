@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="a.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="card">
+  <h1>Admin Panel</h1>
+
+  <input type="text" id="meetingName" placeholder="Nama Pertemuan">
+ <button id="createBtn" onclick="createMeeting()">Buat Pertemuan</button>
+
+  <br><br>
+
+  <h3>QR Code:</h3>
+  <div id="qrcode"></div>
+  <p id="meetingIdText"></p>
+
+  <hr><br>
+
+  <h3>Daftar Meeting:</h3>
+  <div id="meetingList"></div>
+
+  <hr><br>
+
+<h3>Daftar Hadir Meeting Aktif:</h3>
+<div id="attendanceList"></div>
+
+  <br>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script type="module" src="js.js"></script>
+
+</body>
+</html>

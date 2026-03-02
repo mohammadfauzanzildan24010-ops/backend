@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Mahasiswa</title>
+  <link rel="stylesheet" href="a.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN MAHASISWA -->
+  <div class="card">
+    <h1>Login Mahasiswa</h1>
+
+    <input type="text" id="nama" placeholder="Nama Lengkap">
+    <input type="text" id="nim" placeholder="NIM">
+    <input type="text" id="prodi" placeholder="Program Studi">
+
+    <button onclick="loginMahasiswa()">Login Mahasiswa</button>
+  </div>
+
+  <!-- LOGIN ADMIN -->
+  <div class="card admin-card">
+    <h2>Login Admin</h2>
+
+    <input type="email" id="email">
+<input type="password" id="password">
+
+    <button onclick="loginAdmin()">Login Admin</button>
+  </div>
+
+</div>
+
+<script type="module" src="js.js"></script>
+</body>
+</html>
